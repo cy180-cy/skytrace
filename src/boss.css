@@ -1,0 +1,223 @@
+/* Five airspaces. Accent colours come from the same data as the armour. */
+#toolbar #openBoss{display:flex;gap:4px;padding:0 9px;color:#ffdb94;background:#af642d55;border:1px solid #ffd4936e;font-weight:650}
+#toolbar #openBoss:hover{color:#fff1be;background:#cf87349e}
+#openBoss kbd{height:17px;min-width:16px;font:600 11px var(--digit);margin-left:2px;padding:2px}
+.tacDetails .sectorBoss{border-top:1px solid #89bcdb30;color:#ffce8c;margin-top:3px;padding-left:0;width:100%;justify-content:flex-start}
+.tacDetails .sectorBoss svg:last-child{margin-left:auto}
+.tacDetails .sectorBoss:hover{color:white}
+.bossBook,.bossPrompt{background:linear-gradient(124deg,#162e47fa,#06192dfc 75%);padding:clamp(19px,3.2vh,32px) clamp(22px,2.5vw,36px);width:min(100%,960px);border-color:#9cd3fb50}
+.arenaHead,.arenaHead strong,.bossCount,.bossNumbers,.bossNumbers strong,.bossIdentity,.bossBook footer,.bossBook footer>span,.bossPrompt footer,.offerMeta{display:flex;align-items:center}
+.arenaHead{gap:18px;margin-bottom:clamp(14px,2.6vh,23px)}
+.arenaHead h2{font-size:clamp(24px,3.8vh,34px);margin-bottom:0;letter-spacing:2px;line-height:1.16}
+.arenaHead small{color:#98c7de;font:600 11px var(--digit);letter-spacing:2.45px}
+.arenaClose{width:34px;height:34px;border-radius:50%;color:#e7f6ff}
+.arenaClose:hover{background:#d9f6ff1f}
+.arenaHelp{margin-left:auto;display:flex;gap:6px;align-items:center;font-size:12px;color:#adcadf}
+.arenaHelp kbd{font-size:12px;color:#d5eaf7}
+.bossCount{margin-left:8px;font-size:13px;color:#b7d1e2;gap:5px}
+.bossCount b{font:600 22px var(--digit);color:#ffe0a2}
+.bossGrid{display:grid;grid-template-columns:minmax(208px,29%) minmax(0,1fr);gap:clamp(18px,2.2vw,29px)}
+.bossRoster{display:grid;grid-template-rows:repeat(5,1fr);gap:9px}
+.bossRoster button{position:relative;justify-content:flex-start;gap:14px;border-radius:9px;background:#95cfed09;border:1px solid #bfe6fb23;text-align:left;padding:10px 13px}
+.bossRoster button:hover{background:var(--mist);color:#fff;border-color:var(--line)}
+.bossRoster button[aria-pressed=true]{background:linear-gradient(105deg,var(--mist),#152f46aa);box-shadow:inset 3px 0 var(--accent);border-color:var(--accent)}
+.bossRoster i{display:grid;place-items:center;width:39px;height:39px;border-radius:50%;background:#091e3390;color:var(--accent);border:1px solid var(--line)}
+.bossRoster b,.bossRoster small{display:block}
+.bossRoster b{font-size:16px;letter-spacing:1.2px}
+.bossRoster small{font-size:12px;color:#b0ccdf;letter-spacing:1px;margin-top:5px}
+.bossRoster em{font:500 14px var(--digit);letter-spacing:1px;color:#89a5bc;margin-left:auto}
+.bossRoster [aria-pressed=true] :is(b,em),.bossRoster em svg{color:var(--accent)}
+.bossSheet{display:flex;flex-direction:column;justify-content:space-between;gap:13px}
+.bossStage{display:flex;flex:1;flex-direction:column;justify-content:center;overflow:hidden;position:relative;border:1px solid var(--line);border-radius:11px;background:linear-gradient(132deg,#0d2138,#061427);isolation:isolate}
+.bossNumbers,.bossIdentity{position:relative;z-index:1;gap:12px;padding:15px 19px 0}
+.bossNumbers strong{color:#d8eaf7;font-size:13px;gap:6px;font-weight:550;letter-spacing:.7px}
+.bossNumbers span{margin-left:auto;font:600 14px var(--digit);color:var(--accent);letter-spacing:.8px}
+.bossArt{position:relative;isolation:isolate;display:grid;place-items:center;width:100%;height:clamp(210px,32vh,302px)}
+.bossStage .bossArt{flex:auto}
+.bossArt:before{content:"";position:absolute;inset:-22% -5%;background:radial-gradient(ellipse 52% 60%,var(--mist),transparent 92%),radial-gradient(ellipse 40% 45%,var(--mist),transparent 95%);z-index:-2}
+.bossArt:after{position:absolute;content:"";inset:-10% -5%;background:linear-gradient(#85aeff0d 1px,transparent 1px) center/28px 28px,linear-gradient(90deg,#a6d8ff0d 1px,transparent 1px) center/28px 28px;mask-image:radial-gradient(ellipse,#000,transparent 77%);z-index:-2}
+.bossOrbit{position:absolute;height:86%;aspect-ratio:1/1;border-radius:50%;border:1px solid var(--line);box-shadow:0 0 0 11px #a7deff05;z-index:-1}
+.bossOrbit:before,.bossOrbit:after{position:absolute;content:"";inset:7%;border-radius:50%;border:1px dashed var(--line)}
+.bossOrbit:after{inset:-4%;border:2px solid transparent;border-inline-color:var(--accent);opacity:.5;transform:rotate(-32deg);mask-image:linear-gradient(transparent 27%,black 35% 65%,transparent 73%)}
+.bossArt canvas{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 9px #0007);animation:showTarget .31s ease-out}
+@keyframes showTarget{from{opacity:.3;transform:scale(.967)}}
+.bossIdentity{padding:0 19px 15px}
+.bossIdentity h3{margin:0;line-height:1.22;font-size:clamp(23px,3.3vh,31px);letter-spacing:3px}
+.bossIdentity span{line-height:1;letter-spacing:2px;font-size:14px;color:#bbd5e6;padding-left:12px;border-left:1px solid #a6cfe552}
+.bossIdentity b{margin-left:auto;color:var(--accent);font-size:13px;font-weight:600;letter-spacing:1px}
+.bossHint{font-size:14px;line-height:1.79;color:#d4e5f5;margin:0;min-height:3.58em}
+.bossBook footer{justify-content:space-between;gap:9px}
+.bossBook footer>span{gap:7px;font-size:13px;color:#a9c6dc}
+.startBoss kbd{background:transparent;border-color:#6d3a238c;color:#6a3d26;box-shadow:none;text-shadow:none}
+.dueling #sortie :is(.sortiePoints,#points){display:none}
+.dueling #sortie .sortieSub b{font-variant-numeric:tabular-nums}
+.touch .arenaHelp{display:none}
+.touch .bossCount{margin-left:auto}
+.bossPrompt{width:min(100%,568px);position:relative;overflow:hidden;text-align:center;border:1px solid var(--line)}
+.bossPrompt .arenaHead{margin-bottom:0;justify-content:space-between}
+.arenaHead strong{color:var(--accent);font-size:14px;letter-spacing:1.4px;gap:8px}
+.bossPrompt .bossArt{height:clamp(169px,28vh,257px);margin:10px 0 15px}
+.bossPrompt h2{font-size:clamp(24px,3.3vh,31px)}
+.bossPrompt p{color:#d8e9f7;margin:8px 0;font-size:14px;line-height:1.5}
+.offerMeta{justify-content:center;gap:6px;color:var(--accent);line-height:1.7;font:600 14px var(--digit),var(--sans);margin-top:13px}
+.bossPrompt footer{margin-top:23px;gap:12px}
+.bossPrompt footer button{flex:1;min-width:0;padding:0 11px;font-size:14px;gap:7px}
+.bossPrompt .breakdown{display:grid;grid-template-columns:repeat(3,1fr);margin-top:21px;line-height:1.65;color:#adc9de;font-size:12px;letter-spacing:1px}
+.bossPrompt .breakdown b{display:block;color:var(--accent);font:600 20px var(--digit);letter-spacing:0}
+.bossPrompt .breakdown div+div{border-left:1px solid var(--line)}
+
+/* Combat readout and approach shot */
+#bossVital{position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--top) + 49px);width:min(450px,44vw);padding:8px 14px 11px;background:linear-gradient(115deg,#061325ed,#071e34cc);border:1px solid #e8f7ff47;box-shadow:0 3px 22px #04132622;border-radius:8px}
+.bossLine{display:flex;align-items:center;gap:8px;font-size:16px;letter-spacing:1.2px}
+.bossLine svg{color:var(--accent)}
+#bossMode{color:#ffbd7c;font-size:12px;letter-spacing:0}
+#bossHP{font:600 14px var(--digit);margin-left:auto;letter-spacing:1px;color:#f1f9ff}
+.bossMeter{position:relative;overflow:hidden;height:6px;margin-top:7px;background:#d2ecff32;border-radius:1px}
+#bossFill{display:block;width:100%;height:100%;background:var(--accent);transform-origin:0 0;transition:transform .09s linear}
+.rage #bossFill{background:linear-gradient(90deg,#ff6249,var(--accent))}
+.bossMeter:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),#061427aa calc(10% - 2px) 10%)}
+#bossTelegraph{position:absolute;left:50%;transform:translateX(-50%);top:100%;background:#06182ad4;border-radius:0 0 7px 7px;padding:3px 13px 5px;white-space:nowrap;font-size:12px;letter-spacing:1px;font-weight:600;color:var(--accent)}
+.charging #bossTelegraph{background:#852a24ed;color:#ffecd0}
+.intercept #combatHud.duelActive #combatNotice{top:calc(var(--top) + 141px)}
+.intercept #hud:has(#combatHud.presenting)>:not(#combatHud),#combatHud.presenting>:not(#bossEntrance){display:none!important}
+#bossEntrance{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:5.6vh;gap:7px;background:linear-gradient(transparent 52%,#020c16a8);border-block:4.2vh solid #04101b;animation:open .18s ease-out;text-shadow:0 1px 6px #061427,0 0 14px #061427}
+#entryName{font-size:clamp(23px,4.6vh,48px);letter-spacing:.16em;animation:rollIn .64s ease-out}
+#entryRegion{font-size:clamp(12px,1.68vh,17px);color:var(--accent);letter-spacing:.33em;font-weight:700}
+@keyframes rollIn{from{opacity:.2;letter-spacing:.3em}}
+#bossEntrance button{position:absolute;bottom:2.1vh;right:var(--safe);padding:7px 11px;background:#04172a82;border-radius:5px;font-size:12px;color:#e2eff9;gap:5px}
+/* Crop the ends of the tape on narrow desktops. The actual heading
+   stays over the reticle and the toolbar can never cover a bearing. */
+@media(min-width:801px) and (max-width:1740px){
+ #hud #course{justify-content:center;overflow:hidden;width:clamp(100px,calc(94vw - 1030px),394px);mask-image:linear-gradient(90deg,transparent,#000 10% 90%,transparent)}
+ #hud #course #tape{width:clamp(265px,27vw,396px);flex:none}
+}
+@media(min-width:801px) and (max-width:1180px){
+ #hud #course{width:clamp(96px,calc(94vw - 872px),261px)}
+}
+@media(min-width:801px) and (max-width:940px){
+ #hud #course{width:clamp(89px,calc(94vw - 734px),163px)}
+}
+@media(max-width:1370px){
+ #toolbar #openBoss span{display:none}
+ .frontier #toolbar .tool[data-do=photo]{display:none}
+}
+@media(max-width:1180px){
+ #toolbar #openBoss kbd{display:none}
+ .frontier #toolbar .tool[data-do=cockpit]{display:none}
+}
+@media(max-width:1030px){
+ .intercept #course canvas{width:172px}
+ .frontier #toolbar .tool[data-do=sound]{display:none}
+ #toolbar #openBoss{padding-inline:6px}
+}
+@media(max-width:935px){
+ .frontier #hud #course{display:none}
+ .intercept #toolbar .tool[data-do=cockpit]{display:none}
+ .intercept #toolbar .tool[data-do=sound]{display:none}
+ .bossRoster button{padding-inline:9px;gap:10px}
+ .bossBook footer button{padding:0 13px}
+ .bossGrid{grid-template-columns:195px 1fr}
+ #bossVital{top:calc(var(--top) + 59px);width:min(390px,52vw)}
+ .bossLine{font-size:14px;gap:5px}
+ .bossLine b{font-size:12px}
+}
+@media(max-width:760px){
+ .arenaHelp{display:none}
+ .bossCount{margin-left:auto}
+ #toolbar #openBoss{min-width:0;font-size:12px}
+ #toolbar #openBoss svg{display:none}
+ .intercept #hud #course{display:none}
+ .bossBook,.bossPrompt{padding:17px}
+ .arenaHead{gap:10px;margin-bottom:14px}
+ .bossGrid{grid-template-columns:151px 1fr;gap:13px}
+ .bossRoster button{padding:8px;gap:8px}
+ .bossRoster b{font-size:14px}
+ .bossRoster i{width:32px;height:32px}
+ .bossRoster small{font-size:11px}
+ .bossRoster em{display:none}
+ .bossSheet{gap:8px}
+ .bossHint{font-size:13px}
+ .bossBook footer>span{font-size:12px}
+ .bossBook footer .startBoss{height:40px;font-size:13px;gap:7px}
+ .bossArt{height:clamp(136px,29vh,217px)}
+ .bossIdentity,.bossNumbers{padding-inline:11px;gap:7px}
+ .bossIdentity :is(b,span){font-size:12px;letter-spacing:.5px}
+ .bossIdentity h3{font-size:21px}
+ .bossBook footer :is(kbd,span svg){display:none}
+ #bossVital{width:min(362px,66vw);padding:7px 9px 9px;top:calc(var(--top) + 67px)}
+ #bossHP{font-size:12px}
+}
+@media(max-width:600px){
+ .bossGrid{grid-template-columns:minmax(0,1fr)}
+ .bossRoster{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:auto;gap:5px}
+ .bossRoster button{padding:7px 0;flex-direction:column;gap:6px;border-radius:6px}
+ .bossRoster i{border:0;background:transparent;width:21px;height:22px}
+ .bossRoster b{font-size:clamp(10px,2.9vw,14px);letter-spacing:0}
+ .bossRoster small,.bossPrompt kbd{display:none}
+ .bossRoster button[aria-pressed=true]{box-shadow:inset 0 -2px var(--accent)}
+ .bossCount{font-size:11px}
+ .arenaHead h2{font-size:21px}
+ .arenaHead small{font-size:10px;letter-spacing:1.5px}
+ .bossBook,.bossPrompt{padding:15px 12px}
+ .bossBook footer>span{font-size:11px}
+ .bossBook footer .startBoss,.bossPrompt footer button{height:39px;font-size:12px;gap:5px;padding:0 8px;min-width:0}
+ .bossPrompt footer{gap:7px;margin-top:15px}
+ .bossPrompt h2{font-size:23px}
+ .bossPrompt footer svg{display:none}
+ .bossIdentity span{font-size:11px;padding-left:8px;letter-spacing:0}
+ .bossHint{font-size:12px;min-height:0}
+ .arenaHead strong{font-size:13px;letter-spacing:.4px}
+ .bossPrompt .breakdown b{font-size:17px}
+ .dueling .sortieSub{display:none}
+ #bossVital{width:min(90vw,355px);top:calc(var(--top) + 46px)}
+ .intercept #combatHud.duelActive #combatNotice{top:calc(var(--top) + 127px)}
+ .duelActive .sortieSub{display:none}
+ .bossLine{font-size:13px;letter-spacing:.1px}
+ #bossMode{font-size:11px}
+ #bossTelegraph{font-size:11px}
+ #bossEntrance{padding-bottom:10vh}
+}
+@media(max-width:535px) and (min-height:620px){
+ .intercept.touch #hud .duelActive .battleReadout{top:calc(var(--top) + 135px)}
+ .intercept.touch #combatHud.duelActive #combatNotice{top:calc(var(--top) + 234px)}
+}
+@media(max-width:445px){
+ #toolbar #openBoss{padding:0 4px}
+ .intercept #toolbar #openTactics svg,.intercept #toolbar #returnFlight svg,.intercept #toolbar button kbd,.intercept .sortieTitle i,.intercept .sortieTitle span{display:none}
+ #bossHP{font-size:11px;letter-spacing:0}
+ #overlay:is(.show-bosses,.show-bossOffer,.show-debrief){padding-inline:10px}
+ .tacDetails .sectorBoss{margin-top:0;height:32px}
+}
+@media(max-height:610px) and (min-width:601px){
+ #overlay:is(.show-bosses,.show-bossOffer,.show-debrief){padding-block:10px}
+ .bossBook,.bossPrompt{padding:14px 18px}
+ .bossGrid{grid-template-columns:minmax(166px,27%) 1fr;gap:19px}
+ .arenaHead{margin-bottom:10px}
+ .arenaHead h2{font-size:22px;margin:0}
+ .arenaHead small{display:none}
+ .bossRoster{gap:5px}
+ .bossRoster button{padding:5px 9px}
+ .bossRoster i{width:32px;height:32px}
+ .bossRoster b{font-size:14px}
+ .bossRoster small{margin-top:2px;font-size:11px}
+ .bossArt,.bossPrompt .bossArt{height:clamp(109px,34vh,203px);margin:0}
+ .bossIdentity{padding-bottom:8px}
+ .bossNumbers{padding-top:8px}
+ .bossSheet{gap:7px}
+ .bossHint{min-height:0;line-height:1.65;font-size:12px}
+ .bossPrompt footer,.bossPrompt .breakdown,.bossPrompt .offerMeta{margin-top:9px}
+ .bossPrompt h2{font-size:19px;margin-bottom:0}
+ .bossPrompt p{font-size:12px;margin:4px 0}
+ .bossBook footer .startBoss,.bossPrompt footer button{height:36px;font-size:12px;padding:0 12px}
+}
+@media(max-height:525px){
+ .duelActive .sortieSub{display:none}
+ #combatHud #bossVital{top:calc(var(--top) + 35px);padding:4px 9px 6px;width:min(372px,68vw)}
+ .bossLine{font-size:12px}
+ .bossMeter{margin-top:4px;height:4px}
+ #bossTelegraph{font-size:10px;padding:2px 8px}
+ .intercept #combatHud.duelActive #combatNotice{top:calc(var(--top) + 94px)}
+ .tacDetails .sectorBoss{height:25px;margin-top:0}
+ #bossEntrance{padding-bottom:4vh}
+ #bossEntrance button{bottom:3vh}
+}

@@ -1,0 +1,10 @@
+node_modules/
+build/
+artifacts/
+*.log
+*.tmp
+.env
+.env.*
+.npmrc
+.DS_Store
+Thumbs.db

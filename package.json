@@ -1,0 +1,23 @@
+{
+  "name": "skytrace-flight",
+  "private": true,
+  "type": "module",
+  "version": "3.4.0",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node tools/serve.mjs",
+    "play": "node tools/play.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node tools/verify.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.10",
+    "pngjs": "^7.0.0"
+  },
+  "optionalDependencies": {
+    "@ffmpeg-installer/win32-x64": "^4.1.0"
+  }
+}
